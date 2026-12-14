@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056128518948",
+    "project_id": "lakra-ai-studio-41fe2",
+    "storage_bucket": "lakra-ai-studio-41fe2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056128518948:android:9e7cc16023ad746d0dc1b1",
+        "android_client_info": {
+          "package_name": "com.lakra.aistudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKAnCFvUtTukhQ6UypUeM3ZYGClj0CM68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
