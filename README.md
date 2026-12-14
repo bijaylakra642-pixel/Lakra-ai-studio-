@@ -4,7 +4,13 @@ Native Android AI video studio MVP built with Kotlin and Jetpack Compose.
 
 ## Install
 
-Download and install the [Lakra AI Studio APK](downloads/Lakra-AI-Studio-v1.0.0.apk) on an Android device.
+<div align="center">
+
+[![Download Lakra AI Studio for Android](https://img.shields.io/badge/Download-Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](downloads/Lakra-AI-Studio-v1.0.0.apk)
+
+</div>
+
+Download and install the Lakra AI Studio APK on an Android device.
 If prompted, allow your browser or file manager to install unknown apps.
 
 ## Build
